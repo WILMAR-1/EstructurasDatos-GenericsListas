@@ -43,7 +43,7 @@ class Program
     static void MostrarMenuPrincipal()
     {
         ConsolaUI.LimpiarPantalla();
-        ConsolaUI.MostrarTitulo("LISTA GENÉRICA - TDS-010");
+        ConsolaUI.MostrarTitulo("LISTA GENÉRICA");
 
         Console.ForegroundColor = ConsoleColor.DarkGray;
         Console.WriteLine($"  Números: {_servicio.ListaNumerica.Cantidad} | Palabras: {_servicio.ListaPalabras.Cantidad}\n");
